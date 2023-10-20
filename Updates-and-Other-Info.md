@@ -20,7 +20,7 @@ I am going to try the following when I can:
 
 I hope that something will work because I'm very quickly starting to panic.
 
-#### UPDATE:
+**UPDATE:**
 
 I brought my personal laptop, everything works perfectly now. I'm going to try to get as much done before the meeting right now.
 
