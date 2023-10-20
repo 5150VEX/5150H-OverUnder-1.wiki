@@ -15,12 +15,12 @@ Updates made out of meetings only have one section. Usually, these are when I'm 
 Label: **[M]**
 
 Updates done the day of a meeting will be broken into 3 distinct sections:  
-- Before:
+* Before:
 -- Changes made before a meeting at 2 pm
 -- Usually during free periods at school
-- During:
+* During:
 -- Changes made during a meeting from 2 pm to 5 pm
-- After:
+* After:
 -- Any changes made after a meeting, on the same day
 
 ### Late Nights:
