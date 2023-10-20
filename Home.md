@@ -6,10 +6,14 @@ Each update will be dated, labelled, and broken into 3 sections. This is to orga
 
 ### Labels:
 
-**[--]:** Updates done out of meetings.
+Labels will appear next to the date of an update section. The following is what each label means...
 
-**[OM]:** Updates done on the day of an official meeting.
-- Official meetings are meetings that are held in school on Mondays and Thursdays.
+**[==]:** Updates done out of meetings.  
+**[M]:** Updates done on the day of a meeting.  
+**[LN]:** Updates done on the day of a late night meeting. (These meetings last 5-6 hours, taking place before a competition)  
+**[C]:** Updates done during a competition.  
+**[ext]:** Extra updates that I don't think fit in any other label.  
 
-**[LN]:** Updates done on the day of a late night meeting.
-- These meetings last 5-6 hours.
+### Sections:
+
+Most 
