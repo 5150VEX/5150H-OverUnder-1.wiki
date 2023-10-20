@@ -1,4 +1,6 @@
-## 10/20/2023 (before meeting)
+## 10/20/2023 [LN]
+
+### (before meeting)
 
 I have been trying to get pros to work for the past few days now. I have no idea why it doesn't work. 
 
@@ -23,3 +25,7 @@ I hope that something will work because I'm very quickly starting to panic.
 I brought my personal laptop, everything works perfectly now. I'm going to try to get as much done before the meeting right now.
 
 I'm currently going through the process of using LimLib, a library for PID and other QoL stuff.
+
+### (during meeting)
+
+### (after meeting)
