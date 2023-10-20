@@ -1,6 +1,4 @@
-## Updates and other information:
-
-### 10/20/2023 (before meeting)
+## 10/20/2023 (before meeting)
 
 I have been trying to get pros to work for the past few days now. I have no idea why it doesn't work. 
 
