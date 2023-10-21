@@ -1,4 +1,4 @@
-## 10/21/2023 [C]
+## [C] 10/21/2023
 
 I'm starting to transfer Ryan's block code into c++ with pros. I should be fully in control of code for the next competition. It's been a bit rough because I'm still rusty with c++ after AP Comp Sci and learning Java, but it's coming off and stuff is coming back to me.
 
@@ -7,7 +7,7 @@ I'm starting to transfer Ryan's block code into c++ with pros. I should be fully
 
 ---
 
-## 10/20/2023 [LN]
+## [LN] 10/20/2023
 
 ### (before meeting)
 
