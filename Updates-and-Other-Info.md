@@ -1,15 +1,18 @@
 ## [C] 10/21/2023
 
+### At the Comp:
+
 I'm starting to transfer Ryan's block code into c++ with pros. I should be fully in control of code for the next competition. It's been a bit rough because I'm still rusty with c++ after AP Comp Sci and learning Java, but it's coming off and stuff is coming back to me.
 
 - Coded cata
-- 
+
+### At Home:
 
 ---
 
 ## [LN] 10/20/2023
 
-### (before meeting)
+### Before Meeting: 
 
 I have been trying to get pros to work for the past few days now. I have no idea why it doesn't work. 
 
@@ -35,6 +38,6 @@ I brought my personal laptop, everything works perfectly now. I'm going to try t
 
 I'm currently going through the process of using LimLib, a library for PID and other QoL stuff.
 
-### (during meeting)
+### During Meeting:
 
 Me and Austin worked on getting the rest of the code set up and finally got good arcade code. Ryan continued to build so I really couldn't build anything else.
