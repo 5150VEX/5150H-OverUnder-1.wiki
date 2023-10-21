@@ -28,4 +28,11 @@ I'm currently going through the process of using LimLib, a library for PID and o
 
 ### (during meeting)
 
-### (after meeting)
+Me and Austin worked on getting the rest of the code set up and finally got good arcade code. Ryan continued to build so I really couldn't build anything else.
+
+---
+
+## 10/21/2023 [C]
+
+I'm starting to transfer Ryan's block code into c++ with pros. I should be fully in control of code for the next competition. It's been a bit rough because I'm still rusty with c++ after AP Comp Sci and learning Java, but it's coming off and stuff is coming back to me.
+
