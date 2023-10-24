@@ -7,6 +7,15 @@
 
 ## Vars
 
+### bool wingOn
+
+init (only used location so far)
+``` c++
+
+bool wingOn = false;
+
+```
+
 ## Voids
 
 ## 
