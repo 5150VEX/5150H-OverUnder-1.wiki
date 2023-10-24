@@ -1,3 +1,18 @@
+## [M] 10/23/2023
+
+### Before Meeting: 
+
+Didn't work on anything.
+
+### During Meeting:
+
+No major programming happened. 
+
+- Figured out auton pathing for AWP
+- Took the bot home
+
+---
+
 ## [C] 10/21/2023
 
 ### At the Comp:
@@ -5,8 +20,7 @@
 I'm starting to transfer Ryan's block code into c++ with pros. I should be fully in control of code for the next competition. It's been a bit rough because I'm still rusty with c++ after AP Comp Sci and learning Java, but it's coming off and stuff is coming back to me.
 
 - Coded cata
-
-### At Home:
+- More QoL of life stuff
 
 ---
 
