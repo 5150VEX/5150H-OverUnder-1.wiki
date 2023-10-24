@@ -2,12 +2,12 @@
 
 ### bool wingOn
 
-**Initialization: **
+**Initialization:**
 ``` c++
 // line 83
 bool wingOn = false;
 ```
-**Uses: **
+**Uses:**
 ``` c++
 // none
 ```
