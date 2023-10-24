@@ -14,6 +14,8 @@ bool wingOn = false;
 
 # Voids
 
+This is an extensive list of all the functions used in the bot's code. This list will not go over LemLib voids or PROS
+
 ### void cataLaunch()
 
 **Function:**
