@@ -1,21 +1,15 @@
-# Table of Contents:
-
-- [Vars](https://github.com/5150H/5150H-OverUnder-1/wiki/Programming-Explanations#vars)
-- [Voids](https://github.com/5150H/5150H-OverUnder-1/wiki/Programming-Explanations#voids)
-
----
-
-## Vars
+# Vars
 
 ### bool wingOn
 
-init (only used location so far)
+**Initialization: **
 ``` c++
-
+// line 83
 bool wingOn = false;
-
+```
+**Uses: **
+``` c++
+// none
 ```
 
-## Voids
-
-## 
+# Voids
