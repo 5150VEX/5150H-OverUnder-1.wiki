@@ -34,7 +34,9 @@ void cataLaunch(){
 **Found in:**
 ``` c++
 // [line 186] main.cpp > void opcontrol()
-cataLaunch();
+void opcontrol() {...
+    cataLaunch();
+...};
 ```
 
 
