@@ -25,6 +25,8 @@ Updates done the day of a meeting will be broken into 3 distinct sections:
 
 ### Late Nights:
 
+Label: **[LN]**
+
 Updates done the day of a late night will be broken into 2 distinct sections:
 - Before:
 -- Changes made before a meeting at 2 pm
@@ -33,6 +35,14 @@ Updates done the day of a late night will be broken into 2 distinct sections:
 -- Changes made during a meeting from 2 pm to 10 pm or 2 pm to 9 pm
 
 
-**[LN]:** Updates done on the day of a late night meeting. (These meetings last 5-6 hours, taking place before a competition)  
-**[C]:** Updates done during a competition.  
-**[ext]:** Extra updates that I don't think fit in any other label.  
+### Competitions:
+
+Label: **[C]**
+
+Updates done during a competition. These will mostly be brief notes as I'm usually running around during competitions.
+
+### Extra:
+
+Label: **[ext]** 
+
+Extra updates that I don't think fit in any other label.  
