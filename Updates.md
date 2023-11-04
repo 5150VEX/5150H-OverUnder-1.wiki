@@ -1,3 +1,9 @@
+## [LN] 11/4/2023
+
+### During Meeting: 
+
+- Re-tuning PID (did not get it done but made some progress) 
+
 ## [ext] 10/23/2023
 
 ### At Home: 
@@ -6,7 +12,7 @@
 - Attempted tuning
 
 I have spent probably close to 4 hours without a single bit of progress tuning PID. I really don't understand it, which makes the entire process even harder. I'm close to giving up and dropping it for now until Thursday.
- m
+
 ## [M] 10/23/2023
 
 ### Before Meeting: 
