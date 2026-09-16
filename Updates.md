@@ -69,4 +69,4 @@ I'm currently going through the process of using LimLib, a library for PID and o
 
 ### During Meeting:
 
-Me and Austin worked on getting the rest of the code set up and finally got good arcade code. Ryan continued to build so I really couldn't build anything else.
+Me and Madison worked on getting the rest of the code set up and finally got good arcade code. Ryan continued to build so I really couldn't build anything else.
